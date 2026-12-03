@@ -25,3 +25,5 @@ if __name__ == "__main__":
     test_url_ip_dan_kata_kunci_berisiko_tinggi()
     test_url_tld_berisiko_dan_karakter_at()
     print("Semua unit test detector.py berhasil!")
+    def test_url_pendek():
+    assert cek_phishing("https://bit.ly/cek-hadiah")["skor"] >= 15
